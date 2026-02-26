@@ -10,13 +10,8 @@ education: [
   "Warsaw University of Technology (WEITI)"
 ]
 
-fields_of_interests: [
-  "Control Systems",
-  "Industrial Automation",
-  "Machine Learning"
-]
+fields_of_interests: [ "Control Systems", "Industrial Automation", "Machine Learning"]
 
 hobbies: ["Gym", "Gaming"]
 ```
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=75&section=footer"/>
