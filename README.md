@@ -1,16 +1,22 @@
-## Hi there 👋
+### 👨‍💻 About Me
+```yaml
+name: Dominik Bijoch
+located_in: Warsaw, Poland
+current_role: Student of Automation and Robotics (6th Semester)
+university: Politechnika Warszawska
 
-<!--
-**DBijoch/DBijoch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+education: [
+  "B.Sc. in Automation and Robotics",
+  "Warsaw University of Technology (WEITI)"
+]
 
-Here are some ideas to get you started:
+fields_of_interests: [
+  "Control Systems",
+  "Industrial Automation",
+  "Machine Learning"
+]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+hobbies: ["Gym", "Gaming"]
+```
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=60&section=footer"/>
